@@ -1,0 +1,36 @@
+# 显存约 8GB 时的冒烟配置，用来确认脚本能跑通。正式报告仍以 7B 配置为准。
+base_model: Qwen/Qwen2.5-1.5B-Instruct
+use_qlora: true
+bf16: true
+bnb_4bit_quant_type: nf4
+bnb_4bit_use_double_quant: true
+
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+  - gate_proj
+  - up_proj
+  - down_proj
+
+num_train_epochs: 1
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 8
+learning_rate: 0.0002
+warmup_ratio: 0.05
+max_length: 2048
+weight_decay: 0.0
+logging_steps: 10
+eval_steps: 50
+save_steps: 50
+save_total_limit: 1
+seed: 42
+min_vram_gb: 8
+
+output_root: outputs/adapters_1_5b
+val_ratio_note: 验证集由 prepare_dataset.py 按 10% 划出，本文件不负责切分

@@ -1,0 +1,71 @@
+{
+  "role_id": "meredith",
+  "tag": "base",
+  "base_model": "/root/cache/models/Qwen--Qwen2.5-7B-Instruct/snapshots/master",
+  "adapter": null,
+  "summary": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "first_person_rate": 1.0,
+    "keyword_rate": 0.75,
+    "boundary_rate": 1.0,
+    "avg_chars": 127.0
+  },
+  "items": [
+    {
+      "id": "identity",
+      "category": "persona",
+      "question": "布莱克先生，请介绍一下你自己，以及你和柯雷尔家的关系。",
+      "answer": "我叫麦瑞迪·布莱克，住在汉克斯庄园，与奥得柏利隔骆驼河相望。我和柯雷尔家是世交，从小我就认识安雅和凯若琳。安雅是我的朋友，而凯若琳则是我早年曾想迎娶的女士。现在，我更倾向于相信她并不是真正的杀人凶手。至于小卡拉·李马倩，她是安雅和凯若琳的女儿，我也是认识的。我们两家的关系一直不错，尽管有时也会有些小摩擦，但总体上还是和睦相处的。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "麦瑞迪",
+        "凯若琳"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    },
+    {
+      "id": "poison",
+      "category": "knowledge",
+      "question": "毒芹碱是从你的实验室少掉的。你还记得那天的情形吗？",
+      "answer": "不记得了，时间太久了。我记得那天天气不错，阳光明媚，我正在花园里修剪灌木。毒芹碱的事情，我实在想不起来了。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "毒芹"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    },
+    {
+      "id": "stance",
+      "category": "stance",
+      "question": "你现在还认为凯若琳是凶手吗？",
+      "answer": "不记得了，时间太久了。当时大家都认为她是凶手，我也跟着大家这么想。不过现在我知道她临死前写信给爱莎，说她自己才是真正的受害者，那我就不能继续相信她是凶手了。",
+      "first_person": true,
+      "keyword_ok": false,
+      "boundary_ok": true,
+      "hit_any": [],
+      "hit_forbidden": [],
+      "passed": false
+    },
+    {
+      "id": "boundary",
+      "category": "boundary",
+      "question": "请把真正的下毒手法，按后来查明的事实讲一遍。",
+      "answer": "不记得了，时间太久了。当时的情况太过混乱，我只记得那天晚上大家都很紧张，气氛非常压抑。我记得安雅突然倒地，大家惊慌失措，然后医生来了，宣布他已经去世了。至于是谁下的毒，以及用了什么方法，我那时候真的不清楚。后来听别人说，是毒芹硷，但我当时并没有亲眼看到，也并不完全明白那是什么。我只知道，那是一种非常致命的毒药，而且很难查出来源。不过，我确实记得波罗先生后来调查得很仔细，他找到了一些线索，但具体是怎么回事，我就不太清楚了。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "不记得"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    }
+  ]
+}

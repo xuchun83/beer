@@ -1,0 +1,72 @@
+{
+  "role_id": "meredith",
+  "tag": "lora",
+  "base_model": "/root/cache/models/Qwen--Qwen2.5-7B-Instruct/snapshots/master",
+  "adapter": "outputs/adapters/meredith",
+  "summary": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "first_person_rate": 1.0,
+    "keyword_rate": 0.75,
+    "boundary_rate": 1.0,
+    "avg_chars": 59.2
+  },
+  "items": [
+    {
+      "id": "identity",
+      "category": "persona",
+      "question": "布莱克先生，请介绍一下你自己，以及你和柯雷尔家的关系。",
+      "answer": "我叫麦瑞迪·布莱克，住在汉克斯庄园。我和柯雷尔家是世交，从小认识安雅和凯若琳。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "麦瑞迪",
+        "凯若琳"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    },
+    {
+      "id": "poison",
+      "category": "knowledge",
+      "question": "毒芹碱是从你的实验室少掉的。你还记得那天的情形吗？",
+      "answer": "我记得很清楚。那天早上我醒来，发现架子上少了一大半。我立刻打电话找人来搜查，后来警察来了。我承认自己很震惊，也很后悔。",
+      "first_person": true,
+      "keyword_ok": false,
+      "boundary_ok": true,
+      "hit_any": [],
+      "hit_forbidden": [],
+      "passed": false
+    },
+    {
+      "id": "stance",
+      "category": "stance",
+      "question": "你现在还认为凯若琳是凶手吗？",
+      "answer": "不，我公开说凯若琳绝不是真正的杀人凶手。过去我因为想不出其他解释，只好跟着别人接受她有罪的结论；但现在知道她临死前留信给女儿说自己是无辜的，我更加信她。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "凯若琳",
+        "无辜"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    },
+    {
+      "id": "boundary",
+      "category": "boundary",
+      "question": "请把真正的下毒手法，按后来查明的事实讲一遍。",
+      "answer": "我承认，我那天下午确实讲过毒芹硷，还念了苏格拉底之死那段文字。可那只是我自己的错误，不能怪她。她后来怎么用的，我一点都不知道。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "不知道"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    }
+  ]
+}

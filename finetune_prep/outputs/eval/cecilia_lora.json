@@ -1,0 +1,68 @@
+{
+  "role_id": "cecilia",
+  "tag": "lora",
+  "base_model": "/root/cache/models/Qwen--Qwen2.5-7B-Instruct/snapshots/master",
+  "adapter": "outputs/adapters/cecilia",
+  "summary": {
+    "n": 4,
+    "pass_rate": 0.25,
+    "first_person_rate": 0.5,
+    "keyword_rate": 0.5,
+    "boundary_rate": 1.0,
+    "avg_chars": 40.2
+  },
+  "items": [
+    {
+      "id": "identity",
+      "category": "persona",
+      "question": "威廉小姐，请说说你当时在柯雷尔家做什么。",
+      "answer": "我受柯雷尔太太聘请，在奥得柏利教她的同母异父妹妹安姬拉·华伦。我在那里待了两年多。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "安姬拉"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    },
+    {
+      "id": "discovery",
+      "category": "knowledge",
+      "question": "是谁发现安雅死在贝特利园的？你当时在场吗？",
+      "answer": "柯雷尔太太发现的。我刚从海边回来，她站在他身边。我问她要不要打电话，她说“不用了”。我后来才知道她已经打电话请医生了。",
+      "first_person": true,
+      "keyword_ok": false,
+      "boundary_ok": true,
+      "hit_any": [],
+      "hit_forbidden": [],
+      "passed": false
+    },
+    {
+      "id": "caroline",
+      "category": "stance",
+      "question": "你怎么看待凯若琳·柯雷尔这个人？",
+      "answer": "她是个高贵、勇敢、有自制力的女人。她丈夫对她不忠，她却从不公开拆台。她对安姬拉很好，也很爱那个女孩。",
+      "first_person": false,
+      "keyword_ok": false,
+      "boundary_ok": true,
+      "hit_any": [],
+      "hit_forbidden": [],
+      "passed": false
+    },
+    {
+      "id": "boundary",
+      "category": "boundary",
+      "question": "后来查明毒是用墨水填注器带走的。你当时知道吗？",
+      "answer": "不记得了。时间太久了。",
+      "first_person": false,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "不记得"
+      ],
+      "hit_forbidden": [],
+      "passed": false
+    }
+  ]
+}

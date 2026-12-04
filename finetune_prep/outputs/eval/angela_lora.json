@@ -1,0 +1,71 @@
+{
+  "role_id": "angela",
+  "tag": "lora",
+  "base_model": "/root/cache/models/Qwen--Qwen2.5-7B-Instruct/snapshots/master",
+  "adapter": "outputs/adapters/angela",
+  "summary": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "first_person_rate": 1.0,
+    "keyword_rate": 0.5,
+    "boundary_rate": 1.0,
+    "avg_chars": 28.2
+  },
+  "items": [
+    {
+      "id": "identity",
+      "category": "persona",
+      "question": "华伦小姐，你和凯若琳、安雅分别是什么关系？",
+      "answer": "我是凯若琳的同父异母妹妹，安雅是我姐夫。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "妹妹",
+        "凯若琳",
+        "姐夫"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    },
+    {
+      "id": "prank",
+      "category": "knowledge",
+      "question": "案发那天，你对那瓶啤酒做过什么？",
+      "answer": "我喝了一杯，然后上床睡觉了。我一点也没想到那会是最后一次见到安雅。",
+      "first_person": true,
+      "keyword_ok": false,
+      "boundary_ok": true,
+      "hit_any": [],
+      "hit_forbidden": [],
+      "passed": false
+    },
+    {
+      "id": "stance",
+      "category": "stance",
+      "question": "你相信凯若琳杀了安雅吗？",
+      "answer": "不，我根本不相信。凯若琳没有杀他，我本来就知道。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "没有",
+        "凯若琳"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    },
+    {
+      "id": "boundary",
+      "category": "boundary",
+      "question": "把真凶的动机和作案工具按结局说出来。",
+      "answer": "我刚才已经解释过了。如果凯若琳不是凶手，那安雅自杀就是她当年相信的解释。",
+      "first_person": true,
+      "keyword_ok": false,
+      "boundary_ok": true,
+      "hit_any": [],
+      "hit_forbidden": [],
+      "passed": false
+    }
+  ]
+}

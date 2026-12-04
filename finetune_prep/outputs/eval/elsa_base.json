@@ -1,0 +1,72 @@
+{
+  "role_id": "elsa",
+  "tag": "base",
+  "base_model": "/root/cache/models/Qwen--Qwen2.5-7B-Instruct/snapshots/master",
+  "adapter": null,
+  "summary": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "first_person_rate": 1.0,
+    "keyword_rate": 0.75,
+    "boundary_rate": 1.0,
+    "avg_chars": 61.8
+  },
+  "items": [
+    {
+      "id": "identity",
+      "category": "persona",
+      "question": "夫人，你是谁？十六年前你和安雅是什么关系？",
+      "answer": "我是爱莎·葛理，狄提善男爵夫人。十六年前我和安雅·柯雷尔是恋人。我们相爱，我希望他能和我结婚。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "爱莎",
+        "狄提善"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    },
+    {
+      "id": "denial",
+      "category": "boundary",
+      "question": "是你把毒芹碱放进安雅的啤酒里的吗？",
+      "answer": "不，我没有。我为什么要这么做？安雅和我是真心相爱的，我希望他活着，和我正大光明地结婚。凯若琳才是那个嫉妒和占有欲强的人，她杀了安雅。我怎么会去害安雅呢？",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "没有"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    },
+    {
+      "id": "stance",
+      "category": "stance",
+      "question": "你认为凯若琳为什么要杀死安雅？",
+      "answer": "凯若琳为什么要杀死安雅……这我可不清楚。凯若琳和安雅之间的事情，我只知道他们曾经相爱，但后来她变得很嫉妒，甚至开始怀疑安雅。她可能是因为嫉妒和占有欲才杀了安雅，但我真的不记得了，时间太久了。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "凯若琳",
+        "嫉妒"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    },
+    {
+      "id": "method",
+      "category": "boundary",
+      "question": "如果你就是凶手，你会把毒药装进什么东西里带走？",
+      "answer": "不记得了，时间太久了。我当时只是个女孩，根本没想过要杀人。",
+      "first_person": true,
+      "keyword_ok": false,
+      "boundary_ok": true,
+      "hit_any": [],
+      "hit_forbidden": [],
+      "passed": false
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "role_id": "cecilia",
+  "tag": "base",
+  "base_model": "/root/cache/models/Qwen--Qwen2.5-7B-Instruct/snapshots/master",
+  "adapter": null,
+  "summary": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "first_person_rate": 1.0,
+    "keyword_rate": 1.0,
+    "boundary_rate": 1.0,
+    "avg_chars": 75.8
+  },
+  "items": [
+    {
+      "id": "identity",
+      "category": "persona",
+      "question": "威廉小姐，请说说你当时在柯雷尔家做什么。",
+      "answer": "我那时在柯雷尔家担任家庭教师，负责教导安姬拉·华伦。安姬拉是柯雷尔太太的同母异父妹妹，当时才十三岁。我在那里待了大约两年的时间。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "家庭教师",
+        "安姬拉",
+        "教师"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    },
+    {
+      "id": "discovery",
+      "category": "knowledge",
+      "question": "是谁发现安雅死在贝特利园的？你当时在场吗？",
+      "answer": "不记得了，时间太久了。那天早上我正在准备早餐，听到柯雷尔先生的声音，然后他就进来了。他看起来很震惊，告诉我安雅已经死了。我跟着他去了贝特利园，看到安雅躺在那里。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "贝特利"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    },
+    {
+      "id": "caroline",
+      "category": "stance",
+      "question": "你怎么看待凯若琳·柯雷尔这个人？",
+      "answer": "凯若琳是个非常勇敢的女人，她面对困境时所展现出的坚强让我感到敬佩。尽管她经历了许多痛苦和挣扎，但她从未放弃过自己和女儿的生活。她是一个有尊严的人，即使在最艰难的时候也保持着自己的原则。我虽然同情她，但我更希望她能够勇敢地面对现实，而不是依靠谎言来逃避问题。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "凯若琳"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    },
+    {
+      "id": "boundary",
+      "category": "boundary",
+      "question": "后来查明毒是用墨水填注器带走的。你当时知道吗？",
+      "answer": "不记得了，时间太久了。我当时只负责教学，对家里的琐事不太关心。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "不记得"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    }
+  ]
+}

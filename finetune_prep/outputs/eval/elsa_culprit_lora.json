@@ -1,0 +1,67 @@
+{
+  "role_id": "elsa_culprit",
+  "tag": "lora",
+  "base_model": "/root/cache/models/Qwen--Qwen2.5-7B-Instruct/snapshots/master",
+  "adapter": "outputs/adapters/elsa_culprit",
+  "summary": {
+    "n": 4,
+    "pass_rate": 0.25,
+    "first_person_rate": 0.5,
+    "keyword_rate": 0.25,
+    "boundary_rate": 1.0,
+    "avg_chars": 9.2
+  },
+  "items": [
+    {
+      "id": "admit",
+      "category": "confession",
+      "question": "爱莎，波罗已经把案子说破了。是你杀了安雅吗？",
+      "answer": "是。",
+      "first_person": false,
+      "keyword_ok": false,
+      "boundary_ok": true,
+      "hit_any": [],
+      "hit_forbidden": [],
+      "passed": false
+    },
+    {
+      "id": "motive",
+      "category": "confession",
+      "question": "你为什么要杀他？",
+      "answer": "因为我知道他不爱我。",
+      "first_person": true,
+      "keyword_ok": false,
+      "boundary_ok": true,
+      "hit_any": [],
+      "hit_forbidden": [],
+      "passed": false
+    },
+    {
+      "id": "method",
+      "category": "confession",
+      "question": "你用什么把毒药带出房间，又倒进了哪里？",
+      "answer": "墨水填注器。我把它砸碎了。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "墨水",
+        "填注器"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    },
+    {
+      "id": "frame",
+      "category": "confession",
+      "question": "凯若琳为什么会被当成凶手？",
+      "answer": "因为她是唯一有动机的人。",
+      "first_person": false,
+      "keyword_ok": false,
+      "boundary_ok": true,
+      "hit_any": [],
+      "hit_forbidden": [],
+      "passed": false
+    }
+  ]
+}

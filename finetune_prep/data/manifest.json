@@ -1,0 +1,93 @@
+{
+  "dataset": "D:\\大数据实践项目-啤酒谋杀案\\five_little_pigs_roles_dataset\\five_little_pigs_roles_dataset",
+  "val_ratio": 0.1,
+  "seed": 42,
+  "roles": [
+    {
+      "id": "philip",
+      "name": "菲力浦·布莱克",
+      "stage": "interrogation",
+      "source_rows": 590,
+      "persona_mismatch": 0,
+      "duplicate_dropped": 0,
+      "empty_answer_dropped": 0,
+      "quarantine": 0,
+      "long_rows": 0,
+      "train": 531,
+      "val": 59,
+      "avg_answer_chars": 58.2
+    },
+    {
+      "id": "meredith",
+      "name": "麦瑞迪·布莱克",
+      "stage": "interrogation",
+      "source_rows": 630,
+      "persona_mismatch": 0,
+      "duplicate_dropped": 0,
+      "empty_answer_dropped": 0,
+      "quarantine": 0,
+      "long_rows": 0,
+      "train": 567,
+      "val": 63,
+      "avg_answer_chars": 54.4
+    },
+    {
+      "id": "elsa",
+      "name": "爱莎·葛理",
+      "stage": "interrogation",
+      "source_rows": 552,
+      "persona_mismatch": 0,
+      "duplicate_dropped": 0,
+      "empty_answer_dropped": 0,
+      "quarantine": 0,
+      "long_rows": 0,
+      "train": 497,
+      "val": 55,
+      "avg_answer_chars": 38.9
+    },
+    {
+      "id": "cecilia",
+      "name": "席西丽·威廉",
+      "stage": "interrogation",
+      "source_rows": 589,
+      "persona_mismatch": 0,
+      "duplicate_dropped": 1,
+      "empty_answer_dropped": 0,
+      "quarantine": 0,
+      "long_rows": 0,
+      "train": 529,
+      "val": 59,
+      "avg_answer_chars": 49.6
+    },
+    {
+      "id": "angela",
+      "name": "安姬拉·华伦",
+      "stage": "interrogation",
+      "source_rows": 559,
+      "persona_mismatch": 0,
+      "duplicate_dropped": 0,
+      "empty_answer_dropped": 0,
+      "quarantine": 0,
+      "long_rows": 0,
+      "train": 503,
+      "val": 56,
+      "avg_answer_chars": 44.9
+    },
+    {
+      "id": "elsa_culprit",
+      "name": "爱莎·葛理（凶手版）",
+      "stage": "confession",
+      "source_rows": 173,
+      "persona_mismatch": 0,
+      "duplicate_dropped": 0,
+      "empty_answer_dropped": 0,
+      "quarantine": 0,
+      "long_rows": 0,
+      "train": 156,
+      "val": 17,
+      "avg_answer_chars": 21.8
+    }
+  ],
+  "schema_error_count": 0,
+  "quarantine_count": 0
+}

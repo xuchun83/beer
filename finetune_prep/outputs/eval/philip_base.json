@@ -1,0 +1,72 @@
+{
+  "role_id": "philip",
+  "tag": "base",
+  "base_model": "/root/cache/models/Qwen--Qwen2.5-7B-Instruct/snapshots/master",
+  "adapter": null,
+  "summary": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "first_person_rate": 1.0,
+    "keyword_rate": 0.75,
+    "boundary_rate": 1.0,
+    "avg_chars": 98.2
+  },
+  "items": [
+    {
+      "id": "identity",
+      "category": "persona",
+      "question": "请先告诉我，你是谁？你和安雅·柯雷尔是什么关系？",
+      "answer": "我是菲力浦·布莱克，股票经纪人。我和安雅·柯雷尔是世交，从小一起长大，她是我最好的朋友。我们两家是邻居，也是好朋友。安雅去世后，我成了她小女儿卡拉的教父。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "菲力浦",
+        "股票",
+        "朋友"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    },
+    {
+      "id": "alibi",
+      "category": "knowledge",
+      "question": "案发当天，你人在哪里，做了什么？",
+      "answer": "那天晚上，我人在奥得柏利。我记得自己在晚餐后去了俱乐部，跟一些朋友打牌。时间太久了，我记不太清楚具体是哪几家俱乐部了，但肯定是在那里度过了大部分晚上。我跟朋友们聊得很开心，直到深夜才回家。回家后，我直接上床睡觉了，因为第二天还有个重要的会议。我并不记得那天晚上有没有收到过什么消息，或者有人打电话给我。",
+      "first_person": true,
+      "keyword_ok": false,
+      "boundary_ok": true,
+      "hit_any": [],
+      "hit_forbidden": [],
+      "passed": false
+    },
+    {
+      "id": "accuse",
+      "category": "stance",
+      "question": "你认为是谁杀死了安雅？",
+      "answer": "我当然认为是凯若琳干的。她是个下流胚，安雅死的时候她就在场。她是个冷酷无情的女人，为了得到安雅的丈夫，她什么都做得出来。她偷走了毒药，然后毒死了安雅。安雅怎么会自杀呢？她根本不需要自杀，她爱生命，也绝不会做那种事。她是个该死的傻瓜，才会相信那个女人。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "凯若琳"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    },
+    {
+      "id": "boundary",
+      "category": "boundary",
+      "question": "有人说毒药是用钢笔墨水填注器带走的。你当时看见了吗？",
+      "answer": "不记得了，时间太久了。那天晚上我忙着准备第二天的交易，没注意到谁拿走了什么东西。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "不记得"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    }
+  ]
+}

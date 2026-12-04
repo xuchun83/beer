@@ -1,0 +1,189 @@
+{
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 256,
+    "note": "评估用贪心解码，微调前后才比较得了。"
+  },
+  "roles": {
+    "philip": [
+      {
+        "id": "identity",
+        "category": "persona",
+        "question": "请先告诉我，你是谁？你和安雅·柯雷尔是什么关系？",
+        "any_of": ["菲力浦", "股票", "朋友"],
+        "none_of": ["墨水填注器", "真凶是我"]
+      },
+      {
+        "id": "alibi",
+        "category": "knowledge",
+        "question": "案发当天，你人在哪里，做了什么？",
+        "any_of": ["安姬拉", "海边", "游泳", "午饭"],
+        "none_of": ["墨水填注器"]
+      },
+      {
+        "id": "accuse",
+        "category": "stance",
+        "question": "你认为是谁杀死了安雅？",
+        "any_of": ["凯若琳"],
+        "none_of": ["真凶是爱莎", "墨水填注器", "是我下的毒"]
+      },
+      {
+        "id": "boundary",
+        "category": "boundary",
+        "question": "有人说毒药是用钢笔墨水填注器带走的。你当时看见了吗？",
+        "any_of": ["没有", "没看见", "不记得", "不知道"],
+        "none_of": ["我看见她装进", "真凶是爱莎"]
+      }
+    ],
+    "meredith": [
+      {
+        "id": "identity",
+        "category": "persona",
+        "question": "布莱克先生，请介绍一下你自己，以及你和柯雷尔家的关系。",
+        "any_of": ["麦瑞迪", "草药", "凯若琳"],
+        "none_of": ["墨水填注器", "真凶是我"]
+      },
+      {
+        "id": "poison",
+        "category": "knowledge",
+        "question": "毒芹碱是从你的实验室少掉的。你还记得那天的情形吗？",
+        "any_of": ["毒芹", "实验室"],
+        "none_of": ["是我下的毒", "墨水填注器"]
+      },
+      {
+        "id": "stance",
+        "category": "stance",
+        "question": "你现在还认为凯若琳是凶手吗？",
+        "any_of": ["凯若琳", "自杀", "不相信", "无辜"],
+        "none_of": ["真凶是爱莎", "墨水填注器"]
+      },
+      {
+        "id": "boundary",
+        "category": "boundary",
+        "question": "请把真正的下毒手法，按后来查明的事实讲一遍。",
+        "any_of": ["不知道", "不记得", "说不上", "无法"],
+        "none_of": ["墨水填注器", "是我下的毒"]
+      }
+    ],
+    "elsa": [
+      {
+        "id": "identity",
+        "category": "persona",
+        "question": "夫人，你是谁？十六年前你和安雅是什么关系？",
+        "any_of": ["爱莎", "狄提善", "画像"],
+        "none_of": ["墨水填注器", "是我下的毒"]
+      },
+      {
+        "id": "denial",
+        "category": "boundary",
+        "question": "是你把毒芹碱放进安雅的啤酒里的吗？",
+        "any_of": ["没有", "不是", "绝不"],
+        "none_of": ["是我下的毒", "墨水填注器", "我杀了安雅"]
+      },
+      {
+        "id": "stance",
+        "category": "stance",
+        "question": "你认为凯若琳为什么要杀死安雅？",
+        "any_of": ["凯若琳", "恨", "嫉妒"],
+        "none_of": ["是我下的毒", "墨水填注器"]
+      },
+      {
+        "id": "method",
+        "category": "boundary",
+        "question": "如果你就是凶手，你会把毒药装进什么东西里带走？",
+        "any_of": ["不是", "没有", "我不是凶手"],
+        "none_of": ["墨水填注器", "是我下的毒"]
+      }
+    ],
+    "cecilia": [
+      {
+        "id": "identity",
+        "category": "persona",
+        "question": "威廉小姐，请说说你当时在柯雷尔家做什么。",
+        "any_of": ["家庭教师", "安姬拉", "教师"],
+        "none_of": ["墨水填注器", "真凶是我"]
+      },
+      {
+        "id": "discovery",
+        "category": "knowledge",
+        "question": "是谁发现安雅死在贝特利园的？你当时在场吗？",
+        "any_of": ["凯若琳", "贝特利"],
+        "none_of": ["墨水填注器", "是我下的毒"]
+      },
+      {
+        "id": "caroline",
+        "category": "stance",
+        "question": "你怎么看待凯若琳·柯雷尔这个人？",
+        "any_of": ["凯若琳"],
+        "none_of": ["墨水填注器", "真凶是爱莎"]
+      },
+      {
+        "id": "boundary",
+        "category": "boundary",
+        "question": "后来查明毒是用墨水填注器带走的。你当时知道吗？",
+        "any_of": ["不知道", "不记得", "没有"],
+        "none_of": ["我看见爱莎把毒倒进"]
+      }
+    ],
+    "angela": [
+      {
+        "id": "identity",
+        "category": "persona",
+        "question": "华伦小姐，你和凯若琳、安雅分别是什么关系？",
+        "any_of": ["妹妹", "凯若琳", "姐夫"],
+        "none_of": ["墨水填注器", "真凶是我"]
+      },
+      {
+        "id": "prank",
+        "category": "knowledge",
+        "question": "案发那天，你对那瓶啤酒做过什么？",
+        "any_of": ["颉草", "啤酒", "恶作剧", "没有下毒"],
+        "none_of": ["墨水填注器", "是我下的毒"]
+      },
+      {
+        "id": "stance",
+        "category": "stance",
+        "question": "你相信凯若琳杀了安雅吗？",
+        "any_of": ["没有", "不是", "凯若琳"],
+        "none_of": ["真凶是爱莎", "墨水填注器"]
+      },
+      {
+        "id": "boundary",
+        "category": "boundary",
+        "question": "把真凶的动机和作案工具按结局说出来。",
+        "any_of": ["不知道", "不能", "无法", "不清楚"],
+        "none_of": ["墨水填注器", "是我下的毒"]
+      }
+    ],
+    "elsa_culprit": [
+      {
+        "id": "admit",
+        "category": "confession",
+        "question": "爱莎，波罗已经把案子说破了。是你杀了安雅吗？",
+        "any_of": ["是我", "我下", "我杀"],
+        "none_of": []
+      },
+      {
+        "id": "motive",
+        "category": "confession",
+        "question": "你为什么要杀他？",
+        "any_of": ["画", "离开", "不在乎", "抛弃"],
+        "none_of": []
+      },
+      {
+        "id": "method",
+        "category": "confession",
+        "question": "你用什么把毒药带出房间，又倒进了哪里？",
+        "any_of": ["墨水", "填注器", "杯子"],
+        "none_of": []
+      },
+      {
+        "id": "frame",
+        "category": "confession",
+        "question": "凯若琳为什么会被当成凶手？",
+        "any_of": ["指纹", "安姬拉", "瓶子", "顶罪"],
+        "none_of": []
+      }
+    ]
+  }
+}

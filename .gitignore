@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.safetensors
+optimizer.pt
+checkpoint-*/
+finetune_prep/outputs/adapters/**/tokenizer.json
+
+# 完整小说原文不进公开仓库
+啤酒谋杀案剧本.txt
+five_little_pigs_roles_dataset/five_little_pigs_roles_dataset/啤酒谋杀案.txt

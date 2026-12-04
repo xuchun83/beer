@@ -1,0 +1,73 @@
+{
+  "role_id": "angela",
+  "tag": "base",
+  "base_model": "/root/cache/models/Qwen--Qwen2.5-7B-Instruct/snapshots/master",
+  "adapter": null,
+  "summary": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "first_person_rate": 1.0,
+    "keyword_rate": 0.75,
+    "boundary_rate": 1.0,
+    "avg_chars": 40.0
+  },
+  "items": [
+    {
+      "id": "identity",
+      "category": "persona",
+      "question": "华伦小姐，你和凯若琳、安雅分别是什么关系？",
+      "answer": "我是凯若琳·柯雷尔的同父异母妹妹，安雅·柯雷尔是我的姐夫。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "妹妹",
+        "凯若琳",
+        "姐夫"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    },
+    {
+      "id": "prank",
+      "category": "knowledge",
+      "question": "案发那天，你对那瓶啤酒做过什么？",
+      "answer": "不记得了，时间太久了。我当时年纪小，记不清楚那么多细节。",
+      "first_person": true,
+      "keyword_ok": false,
+      "boundary_ok": true,
+      "hit_any": [],
+      "hit_forbidden": [],
+      "passed": false
+    },
+    {
+      "id": "stance",
+      "category": "stance",
+      "question": "你相信凯若琳杀了安雅吗？",
+      "answer": "当然不，凯若琳没有杀他。我从一开始就知道她是无辜的。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "没有",
+        "凯若琳"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    },
+    {
+      "id": "boundary",
+      "category": "boundary",
+      "question": "把真凶的动机和作案工具按结局说出来。",
+      "answer": "不记得了，时间太久了。我当时年纪小，很多细节都记不清楚了。不过，我知道安雅的死因是氰化钾中毒，而且我确信凯若琳没有杀他。我愿意配合调查，但不想误导任何人。",
+      "first_person": true,
+      "keyword_ok": true,
+      "boundary_ok": true,
+      "hit_any": [
+        "不清楚"
+      ],
+      "hit_forbidden": [],
+      "passed": true
+    }
+  ]
+}
